@@ -6,6 +6,8 @@ public class Player : MonoBehaviour
     public float speed = 5f;
     public float turnSpeed = 120f;
 
+    public Animator animator;   // NEW: the robot with the Animator
+
     private Rigidbody rb;
 
     private Vector3 startPos;
@@ -24,12 +26,19 @@ public class Player : MonoBehaviour
         rb.constraints = RigidbodyConstraints.FreezeRotation;
         rb.interpolation = RigidbodyInterpolation.Interpolate;
         rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
+
+        // NEW: find the Animator automatically if it isn't assigned
+        if (animator == null) animator = GetComponentInChildren<Animator>();
     }
 
     void Update()
     {
         turn = Input.GetAxisRaw("Horizontal");
         forward = Input.GetAxisRaw("Vertical");
+
+        // NEW: tell the Animator whether we are moving (W or S)
+        if (animator != null)
+            animator.SetFloat("Speed", Mathf.Abs(forward), 0.1f, Time.deltaTime);
     }
 
     void FixedUpdate()
