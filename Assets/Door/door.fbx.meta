@@ -33,17 +33,10 @@ ModelImporter:
     clipAnimations:
     - serializedVersion: 16
       name: DoorOpen
-<<<<<<< HEAD
       takeName: Cylinder.002|Cylinder.002|Cylinder.002Action
       internalID: 6710718104552521916
       firstFrame: 0
       lastFrame: 238
-=======
-      takeName: Cylinder.002|Cylinder.002Action
-      internalID: -2388811887902066691
-      firstFrame: 1
-      lastFrame: 144
->>>>>>> 7f45f8b86bfe991d59bb6d9ce1109e5ee946b3bd
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
