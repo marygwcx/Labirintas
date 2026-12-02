@@ -87,7 +87,6 @@ public class Player : MonoBehaviour
                 out RaycastHit hit,
                 wallCheckDistance))
             {
-                // Stop forward movement when hitting an obstacle
                 movement = Vector3.zero;
             }
         }
@@ -104,18 +103,24 @@ public class Player : MonoBehaviour
         rb.angularVelocity = Vector3.zero;
     }
 
+    // Respawn when touching an object tagged Respawn
     private void OnCollisionEnter(Collision other)
     {
         if (other.gameObject.CompareTag("Respawn"))
         {
-            Debug.Log("Game over");
-
-            rb.linearVelocity = Vector3.zero;
-            rb.angularVelocity = Vector3.zero;
-
-            rb.position = startPos;
-            rb.rotation = startRotation;
+            RespawnPlayer();
         }
+    }
+
+    private void RespawnPlayer()
+    {
+        Debug.Log("Game over! Respawning player.");
+
+        rb.linearVelocity = Vector3.zero;
+        rb.angularVelocity = Vector3.zero;
+
+        rb.position = startPos;
+        rb.rotation = startRotation;
     }
 }
 
