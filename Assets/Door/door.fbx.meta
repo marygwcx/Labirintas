@@ -12,6 +12,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: be97f0805e30b794d8b0b2226d532d34, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Material.004
     second: {fileID: 2100000, guid: 24a7cf173520cd44b842e4de76a6ab45, type: 2}
   - first:
@@ -24,11 +29,6 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: Material.006
     second: {fileID: 2100000, guid: ac1ce52fdbad06a48a32b936dc7e1b23, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Material.007
-    second: {fileID: 2100000, guid: 88d69a6bc287f464a8926aa0beb39173, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -62,35 +62,6 @@ ModelImporter:
       internalID: -2388811887902066691
       firstFrame: 0
       lastFrame: 144
-      wrapMode: 0
-      orientationOffsetY: 0
-      level: 0
-      cycleOffset: 0
-      loop: 0
-      hasAdditiveReferencePose: 0
-      loopTime: 0
-      loopBlend: 0
-      loopBlendOrientation: 0
-      loopBlendPositionY: 0
-      loopBlendPositionXZ: 0
-      keepOriginalOrientation: 0
-      keepOriginalPositionY: 1
-      keepOriginalPositionXZ: 0
-      heightFromFeet: 0
-      mirror: 0
-      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
-      curves: []
-      events: []
-      transformMask: []
-      maskType: 3
-      maskSource: {instanceID: 0}
-      additiveReferencePoseFrame: 0
-    - serializedVersion: 16
-      name: Plane|Cylinder.002Action
-      takeName: Plane|Cylinder.002Action
-      internalID: 863829477933589295
-      firstFrame: 0
-      lastFrame: 240
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
