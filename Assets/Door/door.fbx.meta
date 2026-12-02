@@ -3,32 +3,7 @@ guid: 64a50d8245f77cb49bcdec12746b6ac7
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects:
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Material
-    second: {fileID: 2100000, guid: a42a91c6167831a48ac6bb7b4c322381, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Material.001
-    second: {fileID: 2100000, guid: be97f0805e30b794d8b0b2226d532d34, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Material.004
-    second: {fileID: 2100000, guid: 24a7cf173520cd44b842e4de76a6ab45, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Material.005
-    second: {fileID: 2100000, guid: 305294db49c6be2458ad7c4564f25099, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Material.006
-    second: {fileID: 2100000, guid: ac1ce52fdbad06a48a32b936dc7e1b23, type: 2}
+  externalObjects: {}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -58,10 +33,10 @@ ModelImporter:
     clipAnimations:
     - serializedVersion: 16
       name: DoorOpen
-      takeName: Cylinder.002|Cylinder.002Action
-      internalID: -2388811887902066691
+      takeName: Cylinder.002|Cylinder.002|Cylinder.002Action
+      internalID: 6710718104552521916
       firstFrame: 0
-      lastFrame: 144
+      lastFrame: 238
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
