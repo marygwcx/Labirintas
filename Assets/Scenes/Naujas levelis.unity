@@ -9614,6 +9614,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 64a50d8245f77cb49bcdec12746b6ac7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1799651038}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 64a50d8245f77cb49bcdec12746b6ac7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1799651043}
   m_SourcePrefab: {fileID: 100100000, guid: 64a50d8245f77cb49bcdec12746b6ac7, type: 3}
 --- !u!1 &1799651037 stripped
 GameObject:
@@ -9718,6 +9721,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1799651043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1799651037}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b91754c6235b83744a0abcf0c00aa2fa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Teleporter
+  sceneName: Level 1
 --- !u!1001 &1804058292
 PrefabInstance:
   m_ObjectHideFlags: 0

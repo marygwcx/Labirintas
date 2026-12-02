@@ -60,7 +60,7 @@ ModelImporter:
       name: DoorOpen
       takeName: Cylinder.002|Cylinder.002Action
       internalID: -2388811887902066691
-      firstFrame: 0
+      firstFrame: 1
       lastFrame: 144
       wrapMode: 0
       orientationOffsetY: 0
