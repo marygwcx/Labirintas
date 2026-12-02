@@ -1245,6 +1245,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Door
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 64a50d8245f77cb49bcdec12746b6ac7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1755,9 +1759,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 601631809635366287, guid: 9e5fadce74dda9646923c0cef9ed548b, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 847989827158907145, guid: 9e5fadce74dda9646923c0cef9ed548b, type: 3}
       propertyPath: m_Name
-      value: Walls (165)
+      value: Tp
       objectReference: {fileID: 0}
     - target: {fileID: 847989827158907145, guid: 9e5fadce74dda9646923c0cef9ed548b, type: 3}
       propertyPath: m_TagString
@@ -1797,7 +1805,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8902044781617911666, guid: 9e5fadce74dda9646923c0cef9ed548b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 34.19
+      value: 34.96
       objectReference: {fileID: 0}
     - target: {fileID: 8902044781617911666, guid: 9e5fadce74dda9646923c0cef9ed548b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -6353,7 +6361,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8902044781617911666, guid: 9e5fadce74dda9646923c0cef9ed548b, type: 3}
       propertyPath: m_LocalScale.z
-      value: 11.444611
+      value: 10.499286
       objectReference: {fileID: 0}
     - target: {fileID: 8902044781617911666, guid: 9e5fadce74dda9646923c0cef9ed548b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6365,7 +6373,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8902044781617911666, guid: 9e5fadce74dda9646923c0cef9ed548b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -36.995
+      value: -37.4679
       objectReference: {fileID: 0}
     - target: {fileID: 8902044781617911666, guid: 9e5fadce74dda9646923c0cef9ed548b, type: 3}
       propertyPath: m_LocalRotation.w
