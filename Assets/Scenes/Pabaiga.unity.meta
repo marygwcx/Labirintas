@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Scenes/Pabaiga.unity.meta
 guid: 9de3438f162621142aa4777c318da78d
+========
+guid: b83f405103d092b42aeb71b296381053
+>>>>>>>> da9266509f0174696f19869c73516b74ce9c3593:Assets/Scenes/Level 4.unity.meta
 DefaultImporter:
   externalObjects: {}
   userData: 
